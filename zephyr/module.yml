@@ -1,4 +1,4 @@
-name: zmk-keyboards-twenny
+name: zmk-keyboard-twenny
 build:
   settings:
     board_root: .
